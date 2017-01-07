@@ -39,7 +39,6 @@ If you are using Maven your pom.xml should look like this:
 					</compilerArgs>
 				</configuration>
 			</plugin>
-	
 		</plugins>
 	</build>
 ```
