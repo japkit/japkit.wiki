@@ -50,3 +50,10 @@ Using `annotationProcessorPaths` is the most recent way to setup annotation proc
 * The `tycho-jdt-compiler` does also not support `annotationProcessorPaths` yet. See [here](https://bugs.eclipse.org/bugs/show_bug.cgi?id=486136).
 
 If any of this is a concern to you, consider to add `japkit-all` as a project dependency with <optional>true</optional> in your pom.xml. If you have multiple annotation processors, do not mix both approaches.
+
+# Eclipse
+Make sure you have the latest version of the [m2e-apt](https://marketplace.eclipse.org/content/m2e-apt) plugin installed, which picks up and applies the annotation processor settings from pom.xml automatically. 
+
+If you use Spring Tool Suite or Spring IDE please make sure do deactivate the following options:
+...
+Those options are similar to what m2e-apt does but they only work if Spring Boot's configuration metadata processor is on classpath. In any other case they will **disable** annotation processing for your project.
