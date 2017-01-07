@@ -15,12 +15,6 @@ If you are using Maven your pom.xml should look like this:
 			<artifactId>japkit-annotations</artifactId>
 			<version>${japkit.version}</version>
 		</dependency>
-		<!-- optional. provides annotations to generate annotations-->
-		<dependency>
-			<groupId>com.github.stefanocke.japkit</groupId>
-			<artifactId>japkit-annotationtemplates</artifactId>
-			<version>${japkit.version}</version>
-		</dependency>
 	</dependencies>
 	...
 	<build>
