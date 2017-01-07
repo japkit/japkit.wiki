@@ -42,3 +42,13 @@ If you are using Maven your pom.xml should look like this:
 		</plugins>
 	</build>
 ```
+Replace `my.trigger.annotations.package` with the name of the package where you define your trigger annotations.
+
+Using `annotationProcessorPaths` is the most recent way to setup annotation processors in Maven. It's advantage is the separation of the annotation processor dependencies from the other dependencies which helps to prevent collisions on classpath. But there are still some issues with that approach:
+* IntelliJ does not recognize `annotationProcessorPaths` until [IDEA-150621](https://youtrack.jetbrains.com/issue/IDEA-150621) is implemented.
+* Due to [MCOMPILER-272](https://issues.apache.org/jira/browse/MCOMPILER-272) you will run into issues when having multiple annotation processors with transitive dependencies.
+* The `tycho-jdt-compiler` does also not support `annotationProcessorPaths` yet. See [here](https://bugs.eclipse.org/bugs/show_bug.cgi?id=486136).
+
+If any of this is a concern to you, consider to add `japkit-all` as a project dependency with <optional>true</optional> in your pom.xml.
+
+If you have multiple annotation processors, do not mix both approaches.
