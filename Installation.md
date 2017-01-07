@@ -55,5 +55,5 @@ If any of this is a concern to you, consider to add `japkit-all` as a project de
 Make sure you have the latest version of the [m2e-apt](https://marketplace.eclipse.org/content/m2e-apt) plugin installed, which picks up and applies the annotation processor settings from pom.xml automatically. 
 
 If you use Spring Tool Suite or Spring IDE please make sure do deactivate the following options:
-...
+![STS](https://raw.githubusercontent.com/wiki/stefanocke/japkit/spring-tool-suite.png)
 Those options are similar to what m2e-apt does but they only work if Spring Boot's configuration metadata processor is on classpath. In any other case they will **disable** annotation processing for your project.
