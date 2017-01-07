@@ -38,6 +38,11 @@ If you are using Maven your pom.xml should look like this:
 							<version>${japkit.version}</version>
 						</path>
 					</annotationProcessorPaths>
+					<compilerArgs>
+						<compilerArg>
+							-Aannotations=my.trigger.annotations.package.*
+						</compilerArg>
+					</compilerArgs>
 				</configuration>
 			</plugin>
 	
