@@ -4,7 +4,7 @@ If you are using Maven your pom.xml should look like this:
 
 ```xml
 	<properties>
-		<japkit.version>1.2.0</japkit.version>
+		<japkit.version>1.5</japkit.version>
 		<m2e.apt.activation>jdt_apt</m2e.apt.activation>
 	</properties>
 	...
