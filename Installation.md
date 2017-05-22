@@ -4,14 +4,14 @@ If you are using Maven your pom.xml should look like this:
 
 ```xml
 	<properties>
-		<japkit.version>1.5</japkit.version>
+		<japkit.version>1.12</japkit.version>
 		<m2e.apt.activation>jdt_apt</m2e.apt.activation>
 	</properties>
 	...
 	<dependencies>
 		<!-- provides annotations like @Trigger, @Class, @Field -->
 		<dependency>
-			<groupId>com.github.stefanocke.japkit</groupId>
+			<groupId>com.github.japkit</groupId>
 			<artifactId>japkit-annotations</artifactId>
 			<version>${japkit.version}</version>
 		</dependency>
@@ -27,8 +27,8 @@ If you are using Maven your pom.xml should look like this:
 					<target>1.8</target>
 					<annotationProcessorPaths>
 						<path>
-							<groupId>com.github.stefanocke.japkit</groupId>
-							<artifactId>japkit-all</artifactId>
+							<groupId>com.github.japkit</groupId>
+							<artifactId>japkit-all-javael3</artifactId>
 							<version>${japkit.version}</version>
 						</path>
 					</annotationProcessorPaths>
@@ -49,7 +49,7 @@ Using `annotationProcessorPaths` is the most recent way to setup annotation proc
 * Due to [MCOMPILER-272](https://issues.apache.org/jira/browse/MCOMPILER-272) you will run into issues when having multiple annotation processors with transitive dependencies.
 * The `tycho-jdt-compiler` does also not support `annotationProcessorPaths` yet. See [here](https://bugs.eclipse.org/bugs/show_bug.cgi?id=486136).
 
-If any of this is a concern to you, consider to add `japkit-all` as a project dependency with `<optional>true</optional>` in your pom.xml. If you have multiple annotation processors, do not mix both approaches.
+If any of this is a concern to you, consider to add `japkit-all-*` as a project dependency with `<optional>true</optional>` in your pom.xml. If you have multiple annotation processors, do not mix both approaches.
 
 # Eclipse
 Make sure you have the latest version of the [m2e-apt](https://marketplace.eclipse.org/content/m2e-apt) plugin installed, which picks up and applies the annotation processor settings from pom.xml automatically. 
