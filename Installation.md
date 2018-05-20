@@ -46,7 +46,7 @@ Replace `my.trigger.annotations.package` with the name of the package where you 
 
 Using `annotationProcessorPaths` is the most recent way to setup annotation processors in Maven (since version 3.5 of maven-compiler-plugin). It's advantage is the separation of the annotation processor dependencies from the other dependencies which helps to prevent collisions on classpath. But there are still some issues with that approach:
 * IntelliJ does not recognize `annotationProcessorPaths` until [IDEA-150621](https://youtrack.jetbrains.com/issue/IDEA-150621) is implemented.
-** Meanwhile (March 2018) it seems to be fixed. But there are some open discussions at [IDEA-150621](https://youtrack.jetbrains.com/issue/IDEA-150621).
+  * Meanwhile (March 2018) it seems to be fixed. But there are some open discussions at [IDEA-150621](https://youtrack.jetbrains.com/issue/IDEA-150621).
 * Due to [MCOMPILER-272](https://issues.apache.org/jira/browse/MCOMPILER-272) you will run into issues when having multiple annotation processors with transitive dependencies.
 * The `tycho-jdt-compiler` does also not support `annotationProcessorPaths` yet. See [here](https://bugs.eclipse.org/bugs/show_bug.cgi?id=486136).
 
