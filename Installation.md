@@ -50,7 +50,7 @@ Using `annotationProcessorPaths` is the most recent way to setup annotation proc
 * Due to [MCOMPILER-272](https://issues.apache.org/jira/browse/MCOMPILER-272) you will run into issues when having multiple annotation processors with transitive dependencies.
 * The `tycho-jdt-compiler` does also not support `annotationProcessorPaths` yet. See [here](https://bugs.eclipse.org/bugs/show_bug.cgi?id=486136).
 
-If any of this is a concern to you, consider to add `japkit-all-*` as a project dependency with `<optional>true</optional>` in your pom.xml. If you have multiple annotation processors, do not mix both approaches.
+If any of this is a concern to you, a workaround is to add `japkit-all-*` as a project dependency with `<optional>true</optional>` in your pom.xml instead of using `annotationProcessorPaths`. If you have multiple annotation processors, do not mix both approaches.
 
 # Eclipse
 Make sure you have the latest version of the [m2e-apt](https://marketplace.eclipse.org/content/m2e-apt) plugin installed, which picks up and applies the annotation processor settings from pom.xml automatically. 
